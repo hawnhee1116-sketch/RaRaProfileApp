@@ -1,0 +1,6 @@
+{
+  "name": "자기소개",
+  "description": "최환희 학생의 이름, 학과, 관심 분야를 소개하고 인사하기 버튼을 누르면 반갑습니다 메시지를 표시하는 Jetpack Compose 자기소개 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
